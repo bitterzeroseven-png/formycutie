@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>for my leedul tiklu ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(180deg, #fff1f5, #ffffff);
+      color: #333;
+      text-align: center;
+      transition: background 0.6s ease;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin: 20px 0;
+    }
+
+    .heart {
+      font-size: 2.5rem;
+      margin: 30px 0;
+    }
+
+    .question {
+      font-size: 2rem;
+      margin: 40px 0 25px;
+      font-weight: bold;
+    }
+
+    button {
+      font-size: 1.1rem;
+      padding: 14px 28px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    button:hover {
+      transform: scale(1.06);
+    }
+
+    .yes {
+      background-color: #ff5c8a;
+      color: white;
+    }
+
+    .yes2 {
+      background-color: #ffd6e0;
+      color: #333;
+    }
+
+    /* YES SCREEN (hidden initially) */
+    #yesScreen {
+      display: none;
+    }
+
+    .big-heart {
+      font-size: 3rem;
+      margin: 30px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- FIRST SCREEN -->
+  <div class="container" id="askScreen">
+    <h1>Hey Babe :D ❤️</h1>
+
+    <p>i know i should’ve asked you sooner babe.</p>
+    <p>and im really really sorry about that :(</p>
+
+    <div class="heart">💗</div>
+
+    <p>
+      you are really really the most important and loved person in my life.
+      i love our giggles and our happy moments soooo much babe, ik things have been rough here and there but hey,
+      we learn from our mistakes, im trying everyday to love you the way you want to be loved babe.
+      <br /><br />
+      i love you the most babe &lt;3
+      <br /><br />
+      i know you have already asked me out but even i wanted to, in my own way, sooo babe...
+    </p>
+
+    <div class="question">
+      Will you be my Valentine?
+    </div>
+
+    <button class="yes" onclick="goYes()">Yes ❤️</button>
+    <button class="yes2" onclick="goYes()">Also Yes 😌</button>
+  </div>
+
+  <!-- YES SCREEN -->
+  <div class="container" id="yesScreen">
+    <h1>HEHE BABE, I KNEW YOU WOULDN’T SAY NO 💕</h1>
+
+    <div class="big-heart">❤️❤️❤️</div>
+
+    <p>
+      im really really happy that its a "YES"
+      <br />
+      I LOVE YOU THE MOST BABEEEEEEEEE.
+      <br />
+      IM LOOKING FORWARD FOR NEXT WEEK MY LOVE &lt;3 :)
+    </p>
+
+    <p>
+      i cant wait for 14th feb hehe❤️
+    </p>
+  </div>
+
+  <script>
+    function goYes() {
+      document.getElementById("askScreen").style.display = "none";
+      document.getElementById("yesScreen").style.display = "block";
+      document.body.style.background = "linear-gradient(180deg, #ffdde7, #ffffff)";
+    }
+  </script>
+</body>
+</html>
